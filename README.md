@@ -6,6 +6,10 @@
 
 هذا المستودع للتحميل فقط: فيه ملفات الإصدارات، وما فيه كود المصدر.
 
+![](docs/screenshots/studio.webp)
+![](docs/screenshots/advanced.webp)
+![](docs/screenshots/home.webp)
+
 ## التحميل
 
 - آخر إصدار: [صفحة الإصدارات](https://github.com/mr-kateba/nakhla-motion-releases/releases/latest)
