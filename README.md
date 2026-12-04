@@ -6,6 +6,10 @@
 
 هذا المستودع للتحميل فقط: فيه ملفات الإصدارات، وما فيه كود المصدر.
 
+![فيديو رقص والحركة نفسها على شخصية ثلاثية الأبعاد](docs/screenshots/demo.gif)
+
+درس بالفيديو مع شرح بالعربي: [nakhla-motion-tutorial.mp4](https://github.com/mr-kateba/nakhla-motion-releases/releases/download/v0.2.1/nakhla-motion-tutorial.mp4) · [الدرس مكتوباً](https://mr-kateba.github.io/motion/)
+
 ![](docs/screenshots/studio.webp)
 ![](docs/screenshots/advanced.webp)
 ![](docs/screenshots/home.webp)
@@ -41,6 +45,8 @@ A Windows app that captures human motion from an ordinary video, puts it on a 3D
 and exports it for animation tools and game engines (GLB, BVH, FBX). Arabic and English interface.
 
 This repository only hosts the release files. It contains no source code.
+
+Demo: the GIF at the top (a 9-second dance clip and the extracted motion on a 3D character). Walkthrough video with Arabic captions: [nakhla-motion-tutorial.mp4](https://github.com/mr-kateba/nakhla-motion-releases/releases/download/v0.2.1/nakhla-motion-tutorial.mp4).
 
 ## Download
 
